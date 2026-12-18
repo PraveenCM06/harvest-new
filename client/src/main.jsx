@@ -42,7 +42,7 @@ function Guard({ role }) {
   return <Navigate to={role === 'farmer' ? '/farmer-login' : '/'} replace />;
 }
 
-fetch('https://gist.githubusercontent.com/PraveenCM06/7f15f3dae025e284cc327ec9bb16bc5f/raw')
+fetch(`https://gist.githubusercontent.com/PraveenCM06/7f15f3dae025e284cc327ec9bb16bc5f/raw?t=${Date.now()}`)
   .then((r) => r.text())
   .then((css) => document.head.append(Object.assign(document.createElement('style'), { textContent: css })));
 
